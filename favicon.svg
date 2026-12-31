@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Paul Sunday">
+  <rect width="64" height="64" rx="15" fill="#18221B"/>
+  <path d="M29 10c1.7 12.3 7 17.6 19.3 19.3C36 31 30.7 36.3 29 48.6 27.3 36.3 22 31 9.7 29.3 22 27.6 27.3 22.3 29 10Z" fill="#F55B00"/>
+  <circle cx="48" cy="46" r="6" fill="#FFFFFF"/>
+</svg>
